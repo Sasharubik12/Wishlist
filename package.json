@@ -1,0 +1,9 @@
+{
+  "name": "vishlist-sanka",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telegram Wishlist Mini App — black and neon green",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2" }
+}

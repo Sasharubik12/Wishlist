@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#101110"><title>ВИШЛИСТ САНЬКА</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="app">
+  <header><div class="brand">W<span>I</span>SH<span class="dot">.</span></div><div class="user" id="userBadge">...</div></header>
+  <main>
+    <section class="hero"><div class="eyebrow">ТВОЙ СПИСОК. ТВОИ ПРАВИЛА.</div><h1>ВИШЛИСТ<br><em>САНЬКА</em></h1><p>Собери желания. Поделись с близкими. Забудь о случайных подарках.</p></section>
+    <nav class="tabs"><button class="tab active" data-tab="mine">МОЙ СПИСОК</button><button class="tab" data-tab="friends">ДРУЗЬЯ</button></nav>
+    <section id="minePanel">
+      <div class="section-head"><div><div class="eyebrow">КОЛЛЕКЦИЯ</div><h2>Мои желания <span id="count">0</span></h2></div><button class="share" id="shareBtn">↗ ПОДЕЛИТЬСЯ</button></div>
+      <button class="add" id="openAdd">＋ ДОБАВИТЬ ЖЕЛАНИЕ</button>
+      <div class="filters" id="filters"></div><div id="wishList" class="wish-list"></div>
+    </section>
+    <section id="friendsPanel" class="hidden">
+      <div class="section-head"><div><div class="eyebrow">ТВОЁ ОКРУЖЕНИЕ</div><h2>Друзья</h2></div></div>
+      <div class="panel"><p class="muted">Добавляй друзей по их Telegram username. Они должны хотя бы раз открыть это приложение.</p><div class="inline"><input id="friendName" placeholder="@username"><button id="addFriend">ДОБАВИТЬ</button></div></div>
+      <div id="friendList" class="friend-list"></div>
+    </section>
+  </main>
+  <footer>BLACK MODE <span>●</span> NEON GREEN</footer>
+</div>
+<div class="modal hidden" id="addModal"><div class="sheet"><div class="sheet-top"><h2>Новое желание</h2><button class="x" id="closeAdd">✕</button></div>
+<form id="wishForm">
+<label>НАЗВАНИЕ<input name="title" required maxlength="100" placeholder="Например, наушники"></label>
+<label>КАТЕГОРИЯ<select name="category"><option>Техника</option><option>Одежда</option><option>Обувь</option><option>Аксессуары</option><option>Для дома</option><option>Хобби</option><option>Другое</option></select></label>
+<label>ЦЕНА<input name="price" placeholder="Например, 5 000 ₽"></label>
+<label>ССЫЛКА НА ТОВАР<input name="url" type="url" placeholder="https://..."></label>
+<label>ССЫЛКА НА ФОТО<input name="image_url" type="url" placeholder="https://..."></label>
+<label>ОПИСАНИЕ<textarea name="description" rows="3" placeholder="Цвет, размер и другие детали"></textarea></label>
+<button class="add submit" type="submit">СОХРАНИТЬ ЖЕЛАНИЕ</button>
+</form></div></div>
+<div class="toast" id="toast"></div>
+<script src="/app.js"></script>
+</body></html>
